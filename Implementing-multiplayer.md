@@ -30,4 +30,4 @@ This is just like the above model, but instead of `modifiers`, we use `setters` 
 
 <br>
 
-> Thank you for reading :) I will be adding more models of communication here as I figure them out_
+> Thank you for reading :) I will be adding more models of communication here as I figure them out
