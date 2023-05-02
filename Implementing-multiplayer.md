@@ -31,6 +31,9 @@ This is just like the above model, but instead of `modifiers`, we use `setters` 
 # Streaming Variables Model
 In this model, `GameState` variables which need to synchronized are streamed continuously between server and clients. The clients then extrapolate the previous `GameState` variables until a new one comes in. This makes it harder to server side validate the game-play.
 
+# Event Forwarder Model
+This model, as the name suggests, just forwards events to all the clients. The server then validates those events later by comparing them with the validation data each client is required to send periodically.
+
 <br>
 
 > Thank you for reading :) I will be adding more models of communication here as I figure them out
