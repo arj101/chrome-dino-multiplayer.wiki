@@ -29,7 +29,7 @@ What makes this model cumulative is the `modifiers`. They act on the previous `G
 This is just like the above model, but instead of `modifiers`, we use `setters` which just overwrites the previous `GameState` and are not relative to the previous `GameState`. In this model, it is possible to synchronize a client even if it skips events. This model is basically just moving the processing part from client side to server side.
 
 # Streaming Variables Model
-In this model, `GameState` variables which need to synchronized are streamed continuously between server and clients. The clients then use extrapolate the previous `GameState` variables until a new one comes in.
+In this model, `GameState` variables which need to synchronized are streamed continuously between server and clients. The clients then extrapolate the previous `GameState` variables until a new one comes in.
 
 <br>
 
